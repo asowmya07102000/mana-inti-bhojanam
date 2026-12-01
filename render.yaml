@@ -1,0 +1,25 @@
+# One-click setup for Render (render.com → New → Blueprint → pick this repository)
+services:
+  - type: web
+    name: mana-inti-bhojanam
+    runtime: node
+    plan: starter            # a paid plan is needed for the disk that keeps orders safe
+    region: singapore        # closest Render region to India
+    buildCommand: echo "no build step"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: KITCHEN_TZ
+        value: Asia/Kolkata
+      - key: DATA_FILE
+        value: /var/data/data.json
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false          # Render asks you to type this when you create the service
+    disk:
+      name: kitchen-data
+      mountPath: /var/data
+      sizeGB: 1

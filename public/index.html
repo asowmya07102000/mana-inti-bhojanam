@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mana Inti Bhojanam — Tomorrow's Lunch</title>
+  <meta name="description" content="Fresh home-cooked lunch delivered to your door. See tomorrow's menu and book your meal.">
+  <meta name="theme-color" content="#fff8ee">
+  <link rel="icon" type="image/png" href="logo-128.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600..800;1,9..144,600..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/"><span id="brandMark"></span><span class="brand-name" id="brandName">Mana Inti Bhojanam</span></a>
+      <div id="userArea"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow" id="status"><span class="dot"></span><span id="statusText">Loading…</span></span>
+          <h1 id="heroTitle">Tomorrow's lunch,<br><em>cooked at home</em> with love.</h1>
+          <p class="lead" id="tagline">Homemade meals. Happiness in every bite! See what's cooking and reserve your plate before the kitchen closes tonight.</p>
+          <div class="hero-meta" id="heroMeta"></div>
+          <div class="hero-ctas"><a href="#order" class="btn btn-primary" id="heroCta">Reserve my lunch →</a><a href="#plans" class="btn btn-soft" id="plansCta">Monthly plans</a></div>
+        </div>
+        <div class="thali-wrap" id="thaliWrap"></div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2>On the menu</h2>
+            <p class="sub" id="menuDate"></p>
+          </div>
+        </div>
+        <div id="menuBody"></div>
+      </div>
+    </section>
+
+    <section id="order">
+      <div class="wrap">
+        <div class="sec-head"><div><h2 id="orderTitle">Book your meal</h2><p class="sub" id="orderSub">Four quick steps. Takes less than a minute.</p></div></div>
+        <div id="orderBody"></div>
+      </div>
+    </section>
+
+    <section id="plans">
+      <div class="wrap">
+        <div class="sec-head"><div><h2>Monthly plans</h2><p class="sub">Lunch sorted for the month. Skip any day, add more any day.</p></div></div>
+        <div id="plansBody"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="how">
+          <div class="how-card"><div class="n">01</div><h4>See tomorrow's menu</h4><p>Every evening we post exactly what's cooking for the next day's lunch.</p></div>
+          <div class="how-card"><div class="n">02</div><h4>Say yes &amp; pick plates</h4><p>Choose how many people you're feeding and where we should deliver.</p></div>
+          <div class="how-card"><div class="n">03</div><h4>Hot lunch at your door</h4><p>Cooked fresh in the morning and delivered warm, right at lunch time.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><img class="foot-logo" src="logo.png" alt="" width="88" height="88">Made with ❤️ in a home kitchen · <span id="footName">Mana Inti Bhojanam</span><span id="footPhone"></span></div></footer>
+  <div id="modalRoot"></div>
+  <div id="toast"></div>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/vendor/qrcode.js"></script>
+  <script src="/common.js"></script>
+  <script src="/address.js"></script>
+  <script src="/plans.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

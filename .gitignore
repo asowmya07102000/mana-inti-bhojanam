@@ -1,0 +1,6 @@
+# customer data and backups live on the server's disk, never in git
+data/
+node_modules/
+*.log
+.DS_Store
+screenshots/
