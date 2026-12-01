@@ -21,8 +21,8 @@ async function boot() {
     $('#brandName').textContent = o.settings.kitchenName;
     $('#logout').classList.remove('hidden');
     await loadMenu(); await loadOrders(); A.menuPublished = A.published;
-    render();
     await loadActivity(true);
+    render();
     setInterval(pollActivity, 15000);
   } catch (e) {
     if (e.status === 401) { localStorage.removeItem('ak_admin'); renderLogin(); } else toast(e.message, true);
