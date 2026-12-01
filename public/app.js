@@ -327,7 +327,7 @@ function authFormHTML(k) {
     </div>
     <form class="form" id="${k}Auth" autocomplete="on">
       <div class="field"><label for="${k}User">${up ? 'Username (your name)' : 'Username or mobile number'}</label>
-        <input id="${k}User" autocomplete="username" maxlength="40" required placeholder="${up ? 'e.g. Priya' : 'e.g. Mauli'}"></div>
+        <input id="${k}User" autocomplete="username" maxlength="40" required placeholder="${up ? 'e.g. Priya' : 'e.g. Mouli'}"></div>
       ${up ? `<div class="field"><label for="${k}Phone">Mobile number</label><input id="${k}Phone" inputmode="numeric" autocomplete="tel" maxlength="14" required placeholder="98765 43210"></div>` : ''}
       <div class="field"><label for="${k}Pass">Password</label>
         <input id="${k}Pass" type="password" autocomplete="${up ? 'new-password' : 'current-password'}" required minlength="${up ? 4 : 1}" placeholder="${up ? 'At least 4 characters' : ''}"></div>
