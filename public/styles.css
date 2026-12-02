@@ -486,3 +486,11 @@ footer a { color: var(--ink-2); }
   .pay-card { width: auto; }
   .map-wrap { height: 240px; }
 }
+
+/* hero: just the logo, centred */
+.hero-logo { position: relative; width: 100%; max-width: 380px; height: auto; border-radius: 50%; margin: 0 auto;
+  box-shadow: 0 0 0 8px var(--paper), var(--shadow-lg); animation: logo-in .6s ease-out both; }
+@keyframes logo-in { from { opacity: 0; transform: scale(.92); } }
+@media (max-width: 900px) { .hero-logo { max-width: 240px; } }
+@media (max-width: 560px) { .hero-logo { max-width: 190px; } }
+@media (prefers-reduced-motion: reduce) { .hero-logo { animation: none; } }

@@ -82,7 +82,7 @@ function renderStatus() {
 
 function renderHero() {
   const { menu, date, settings } = S.info;
-  $('#thaliWrap').innerHTML = thaliSVG(menu?.items) + `<img class="hero-badge" src="logo.png" alt="${esc(settings.kitchenName)} logo" width="160" height="160">`;
+  $('#thaliWrap').innerHTML = `<img class="hero-logo" src="logo.png" alt="${esc(settings.kitchenName)} logo" width="320" height="320">`;
   const pills = [
     ['📅', 'Lunch for', fmtDate(date, { weekday: 'long', day: 'numeric', month: 'short' })],
     ['🛵', 'Delivered', settings.deliveryWindow],
@@ -338,7 +338,7 @@ function authFormHTML(k) {
 // rerender: redraws the form when switching tabs; done: called after a successful sign-in
 function bindAuthForm(k, rerender, done) {
   document.querySelectorAll('[data-mode]').forEach((b) => b.onclick = () => { AUTH_MODE = b.dataset.mode; rerender(); });
-  setTimeout(() => $('#' + k + 'User')?.focus(), 30);
+  if (k !== 'o') setTimeout(() => $('#' + k + 'User')?.focus(), 30); // focus only inside pop-ups, so the page doesn't jump on load
   $('#' + k + 'Auth').onsubmit = async (e) => {
     e.preventDefault();
     const btn = e.target.querySelector('button[type=submit]'); btn.disabled = true;
